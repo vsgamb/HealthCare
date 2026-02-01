@@ -34,12 +34,4 @@ public class CallbackUtils {
 
         return transactionStatus;
     }
-
-//    public static org.healthcare.models.response.TransactionResponse convertToTransactionResponse(CallbackTransactionRequest callbackTransactionRequest) {
-//        return new TransactionResponse.Builder()
-//                .orderId(callbackTransactionRequest.getOrderId())
-//                .status(callbackTransactionRequest.getStatus())
-//                .gateway(callbackTransactionRequest.getGateway())
-//                .build();
-//    }
 }

@@ -2,7 +2,6 @@ package src.main.java.org.healthcare.models.gateway;
 
 import java.time.Duration;
 import java.time.Instant;
-import java.util.Deque;
 import java.util.concurrent.ConcurrentLinkedDeque;
 import java.util.concurrent.atomic.AtomicInteger;
 

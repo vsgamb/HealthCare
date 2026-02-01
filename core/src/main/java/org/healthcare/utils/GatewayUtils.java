@@ -27,13 +27,11 @@ public class GatewayUtils {
             return Set.of();
         }
 
-        // Normalize config keys
         Set<String> configuredGatewayNames =
                 gatewayConfigs.keySet().stream()
                         .map(String::toLowerCase)
                         .collect(Collectors.toSet());
 
-        // Pick only gateways which have config
         return allGateways.stream()
                 .filter(gateway ->
                         configuredGatewayNames.contains(
