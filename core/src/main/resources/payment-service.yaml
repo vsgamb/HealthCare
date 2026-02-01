@@ -1,0 +1,18 @@
+server:
+  applicationConnectors:
+    - type: http
+      port: 8080
+
+gatewayConfiguration:
+  gateways:
+    Razorpay:
+      weight: 50
+    Payu:
+      weight: 30
+    Cashfree:
+      weight: 20
+
+health:
+  defaultWindowSize: 10
+  defaultFailureThreshold: 0.10
+  defaultCooldownMinutes: 2
